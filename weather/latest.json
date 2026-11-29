@@ -1,76 +1,78 @@
 {
-  "received_utc": "2026-11-28T09:40:12+00:00",
+  "received_utc": "2026-11-29T09:40:09+00:00",
   "city": "Middletown",
   "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 34,
+      "temp": 41,
       "unit": "F",
-      "wind": "9 mph SW",
-      "precip_pct": 0,
-      "detail": "Partly cloudy, with a low around 34. Southwest wind around 9 mph."
-    },
-    {
-      "name": "Saturday",
-      "temp": 53,
-      "unit": "F",
-      "wind": "7 to 12 mph SW",
-      "precip_pct": 0,
-      "detail": "Partly sunny, with a high near 53. Southwest wind 7 to 12 mph."
-    },
-    {
-      "name": "Saturday Night",
-      "temp": 39,
-      "unit": "F",
-      "wind": "5 to 8 mph S",
-      "precip_pct": 6,
-      "detail": "Mostly cloudy, with a low around 39. South wind 5 to 8 mph."
+      "wind": "8 mph S",
+      "precip_pct": 9,
+      "detail": "Mostly cloudy, with a low around 41. South wind around 8 mph."
     },
     {
       "name": "Sunday",
-      "temp": 58,
+      "temp": 55,
       "unit": "F",
-      "wind": "9 to 18 mph S",
-      "precip_pct": 90,
-      "detail": "Rain showers between 8am and 1pm, then showers and thunderstorms. Mostly cloudy, with a high near 58. South wind 9 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+      "wind": "9 to 16 mph S",
+      "precip_pct": 92,
+      "detail": "Rain showers likely between 8am and 10am, then showers and thunderstorms. Mostly cloudy, with a high near 55. South wind 9 to 16 mph, with gusts as high as 37 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Sunday Night",
-      "temp": 33,
+      "temp": 35,
       "unit": "F",
-      "wind": "13 to 20 mph W",
-      "precip_pct": 80,
-      "detail": "Showers and thunderstorms before 1am. Mostly cloudy, with a low around 33. West wind 13 to 20 mph, with gusts as high as 37 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible."
+      "wind": "13 to 18 mph W",
+      "precip_pct": 89,
+      "detail": "Showers and thunderstorms before 1am. Mostly cloudy, with a low around 35. West wind 13 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Monday",
       "temp": 45,
       "unit": "F",
-      "wind": "3 to 10 mph W",
-      "precip_pct": 10,
-      "detail": "Mostly sunny, with a high near 45."
+      "wind": "3 to 13 mph W",
+      "precip_pct": 2,
+      "detail": "Partly sunny, with a high near 45. West wind 3 to 13 mph."
     },
     {
       "name": "Monday Night",
-      "temp": 26,
+      "temp": 28,
       "unit": "F",
-      "wind": "0 to 3 mph S",
+      "wind": "0 to 3 mph NE",
       "precip_pct": 0,
-      "detail": "Partly cloudy, with a low around 26."
+      "detail": "Partly cloudy, with a low around 28. Northeast wind 0 to 3 mph."
     },
     {
       "name": "Tuesday",
-      "temp": 51,
+      "temp": 52,
       "unit": "F",
-      "wind": "6 mph SE",
+      "wind": "3 to 7 mph SE",
       "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 51."
+      "detail": "Mostly sunny, with a high near 52."
+    },
+    {
+      "name": "Tuesday Night",
+      "temp": 35,
+      "unit": "F",
+      "wind": "7 mph S",
+      "precip_pct": 0,
+      "detail": "Mostly clear, with a low around 35."
+    },
+    {
+      "name": "Wednesday",
+      "temp": 59,
+      "unit": "F",
+      "wind": "7 to 10 mph S",
+      "precip_pct": 0,
+      "detail": "Sunny, with a high near 59."
     }
   ],
   "nws_place": "Middletown, KY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-11-28T06:55:59+00:00",
-  "alerts": []
+  "forecast_updated": "2026-11-29T08:11:08+00:00",
+  "alerts": [
+    "Wind Advisory issued November 29 at 3:09AM EST until November 30 at 1:00AM EST by NWS Louisville KY"
+  ]
 }
