@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-05T10:40:10+00:00",
+  "received_utc": "2026-12-06T10:40:11+00:00",
   "city": "Bridgeton",
   "state": "MO",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 49,
-      "unit": "F",
-      "wind": "3 mph W",
-      "precip_pct": 1,
-      "detail": "Mostly cloudy, with a low around 49. West wind around 3 mph."
-    },
-    {
-      "name": "Saturday",
-      "temp": 59,
-      "unit": "F",
-      "wind": "3 mph SW",
-      "precip_pct": 2,
-      "detail": "Mostly cloudy, with a high near 59. Southwest wind around 3 mph."
-    },
-    {
-      "name": "Saturday Night",
       "temp": 52,
       "unit": "F",
-      "wind": "2 to 10 mph SE",
+      "wind": "10 mph SE",
       "precip_pct": 100,
-      "detail": "A chance of rain between 9pm and midnight, then rain and a chance of thunderstorms. Cloudy, with a low around 52. Southeast wind 2 to 10 mph. Chance of precipitation is 100%."
+      "detail": "Showers and thunderstorms. Cloudy. Low around 52, with temperatures rising to around 56 overnight. Southeast wind around 10 mph. Chance of precipitation is 100%."
     },
     {
       "name": "Sunday",
-      "temp": 64,
+      "temp": 65,
       "unit": "F",
-      "wind": "8 to 15 mph SW",
-      "precip_pct": 86,
-      "detail": "Rain and a slight chance of thunderstorms. Mostly cloudy. High near 64, with temperatures falling to around 57 in the afternoon. Southwest wind 8 to 15 mph. Chance of precipitation is 90%."
+      "wind": "6 to 15 mph SW",
+      "precip_pct": 87,
+      "detail": "Showers and thunderstorms before 8am, then isolated showers and thunderstorms between 2pm and 3pm, then a chance of rain. Cloudy. High near 65, with temperatures falling to around 54 in the afternoon. Southwest wind 6 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 90%."
     },
     {
       "name": "Sunday Night",
-      "temp": 34,
+      "temp": 33,
       "unit": "F",
-      "wind": "10 to 16 mph NW",
-      "precip_pct": 48,
-      "detail": "A chance of rain before midnight. Mostly cloudy, with a low around 34. Northwest wind 10 to 16 mph. Chance of precipitation is 50%."
+      "wind": "10 to 16 mph N",
+      "precip_pct": 50,
+      "detail": "A chance of rain before 11pm. Mostly cloudy, with a low around 33. North wind 10 to 16 mph, with gusts as high as 32 mph. Chance of precipitation is 50%."
     },
     {
       "name": "Monday",
       "temp": 46,
       "unit": "F",
-      "wind": "3 to 9 mph NW",
+      "wind": "2 to 9 mph NW",
       "precip_pct": 0,
-      "detail": "Sunny. High near 46, with temperatures falling to around 42 in the afternoon."
+      "detail": "Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind 2 to 9 mph."
     },
     {
       "name": "Monday Night",
       "temp": 28,
       "unit": "F",
-      "wind": "2 mph N",
+      "wind": "1 mph W",
+      "precip_pct": 0,
+      "detail": "Mostly clear, with a low around 28. West wind around 1 mph."
+    },
+    {
+      "name": "Tuesday",
+      "temp": 50,
+      "unit": "F",
+      "wind": "3 mph SW",
+      "precip_pct": 0,
+      "detail": "Sunny. High near 50, with temperatures falling to around 46 in the afternoon."
+    },
+    {
+      "name": "Tuesday Night",
+      "temp": 28,
+      "unit": "F",
+      "wind": "2 mph SW",
       "precip_pct": 0,
       "detail": "Mostly clear, with a low around 28."
     },
     {
-      "name": "Tuesday",
-      "temp": 48,
+      "name": "Wednesday",
+      "temp": 50,
       "unit": "F",
-      "wind": "2 mph NW",
-      "precip_pct": 0,
-      "detail": "Sunny, with a high near 48."
+      "wind": "1 to 6 mph SW",
+      "precip_pct": 2,
+      "detail": "Sunny, with a high near 50."
     }
   ],
   "nws_place": "Bridgeton, MO",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.8&lon=-90.4",
-  "forecast_updated": "2026-12-05T09:56:21+00:00",
+  "forecast_updated": "2026-12-06T10:21:13+00:00",
   "alerts": []
 }
