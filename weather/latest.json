@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-06T10:40:11+00:00",
-  "city": "Bridgeton",
-  "state": "MO",
+  "received_utc": "2026-12-07T09:40:12+00:00",
+  "city": "Middletown",
+  "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 52,
+      "temp": 38,
       "unit": "F",
-      "wind": "10 mph SE",
-      "precip_pct": 100,
-      "detail": "Showers and thunderstorms. Cloudy. Low around 52, with temperatures rising to around 56 overnight. Southeast wind around 10 mph. Chance of precipitation is 100%."
-    },
-    {
-      "name": "Sunday",
-      "temp": 65,
-      "unit": "F",
-      "wind": "6 to 15 mph SW",
-      "precip_pct": 87,
-      "detail": "Showers and thunderstorms before 8am, then isolated showers and thunderstorms between 2pm and 3pm, then a chance of rain. Cloudy. High near 65, with temperatures falling to around 54 in the afternoon. Southwest wind 6 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 90%."
-    },
-    {
-      "name": "Sunday Night",
-      "temp": 33,
-      "unit": "F",
-      "wind": "10 to 16 mph N",
-      "precip_pct": 50,
-      "detail": "A chance of rain before 11pm. Mostly cloudy, with a low around 33. North wind 10 to 16 mph, with gusts as high as 32 mph. Chance of precipitation is 50%."
+      "wind": "16 mph NW",
+      "precip_pct": 2,
+      "detail": "Cloudy, with a low around 38. Northwest wind around 16 mph."
     },
     {
       "name": "Monday",
-      "temp": 46,
+      "temp": 44,
       "unit": "F",
-      "wind": "2 to 9 mph NW",
+      "wind": "6 to 14 mph NW",
       "precip_pct": 0,
-      "detail": "Mostly sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind 2 to 9 mph."
+      "detail": "Mostly sunny, with a high near 44. Northwest wind 6 to 14 mph."
     },
     {
       "name": "Monday Night",
-      "temp": 28,
+      "temp": 27,
       "unit": "F",
-      "wind": "1 mph W",
+      "wind": "0 to 3 mph NW",
       "precip_pct": 0,
-      "detail": "Mostly clear, with a low around 28. West wind around 1 mph."
+      "detail": "Mostly clear, with a low around 27. Northwest wind 0 to 3 mph."
     },
     {
       "name": "Tuesday",
-      "temp": 50,
+      "temp": 49,
       "unit": "F",
       "wind": "3 mph SW",
       "precip_pct": 0,
-      "detail": "Sunny. High near 50, with temperatures falling to around 46 in the afternoon."
+      "detail": "Sunny, with a high near 49. Southwest wind around 3 mph."
     },
     {
       "name": "Tuesday Night",
       "temp": 28,
       "unit": "F",
-      "wind": "2 mph SW",
+      "wind": "1 mph S",
       "precip_pct": 0,
-      "detail": "Mostly clear, with a low around 28."
+      "detail": "Partly cloudy, with a low around 28. South wind around 1 mph."
     },
     {
       "name": "Wednesday",
       "temp": 50,
       "unit": "F",
-      "wind": "1 to 6 mph SW",
+      "wind": "3 mph SE",
       "precip_pct": 2,
-      "detail": "Sunny, with a high near 50."
+      "detail": "Partly sunny, with a high near 50."
+    },
+    {
+      "name": "Wednesday Night",
+      "temp": 33,
+      "unit": "F",
+      "wind": "3 mph S",
+      "precip_pct": 26,
+      "detail": "A chance of rain showers after 7pm. Mostly cloudy, with a low around 33. Chance of precipitation is 30%."
+    },
+    {
+      "name": "Thursday",
+      "temp": 49,
+      "unit": "F",
+      "wind": "5 to 12 mph SW",
+      "precip_pct": 26,
+      "detail": "A chance of rain showers. Partly sunny, with a high near 49. Chance of precipitation is 30%."
     }
   ],
-  "nws_place": "Bridgeton, MO",
-  "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.8&lon=-90.4",
-  "forecast_updated": "2026-12-06T10:21:13+00:00",
+  "nws_place": "Middletown, KY",
+  "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
+  "forecast_updated": "2026-12-07T06:26:01+00:00",
   "alerts": []
 }
