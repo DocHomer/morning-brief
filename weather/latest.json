@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-11T09:40:12+00:00",
+  "received_utc": "2026-12-12T09:40:18+00:00",
   "city": "Middletown",
   "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 29,
-      "unit": "F",
-      "wind": "12 mph W",
-      "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 29. West wind around 12 mph."
-    },
-    {
-      "name": "Friday",
-      "temp": 45,
-      "unit": "F",
-      "wind": "6 to 9 mph W",
-      "precip_pct": 0,
-      "detail": "Sunny, with a high near 45. West wind 6 to 9 mph."
-    },
-    {
-      "name": "Friday Night",
       "temp": 35,
       "unit": "F",
-      "wind": "5 to 9 mph S",
-      "precip_pct": 2,
-      "detail": "Mostly clear, with a low around 35. South wind 5 to 9 mph."
+      "wind": "9 mph S",
+      "precip_pct": 0,
+      "detail": "Clear, with a low around 35. South wind around 9 mph."
     },
     {
       "name": "Saturday",
-      "temp": 55,
+      "temp": 56,
       "unit": "F",
-      "wind": "9 to 15 mph S",
+      "wind": "9 to 16 mph S",
       "precip_pct": 0,
-      "detail": "Sunny, with a high near 55. South wind 9 to 15 mph."
+      "detail": "Mostly sunny, with a high near 56. South wind 9 to 16 mph."
     },
     {
       "name": "Saturday Night",
       "temp": 44,
       "unit": "F",
-      "wind": "14 mph S",
-      "precip_pct": 83,
-      "detail": "Rain showers after 1am. Mostly cloudy, with a low around 44. South wind around 14 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+      "wind": "15 mph S",
+      "precip_pct": 92,
+      "detail": "Rain showers after 10pm. Mostly cloudy, with a low around 44. South wind around 15 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
     },
     {
       "name": "Sunday",
-      "temp": 50,
+      "temp": 51,
       "unit": "F",
-      "wind": "3 to 12 mph S",
-      "precip_pct": 96,
-      "detail": "Rain showers. Cloudy, with a high near 50. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+      "wind": "3 to 13 mph S",
+      "precip_pct": 99,
+      "detail": "Rain showers. Cloudy, with a high near 51. South wind 3 to 13 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
     },
     {
       "name": "Sunday Night",
-      "temp": 42,
+      "temp": 44,
       "unit": "F",
-      "wind": "3 to 10 mph E",
-      "precip_pct": 97,
-      "detail": "Rain showers. Cloudy, with a low around 42. Chance of precipitation is 100%."
+      "wind": "3 to 8 mph E",
+      "precip_pct": 99,
+      "detail": "Rain showers. Cloudy, with a low around 44. East wind 3 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
     },
     {
       "name": "Monday",
-      "temp": 49,
+      "temp": 53,
       "unit": "F",
-      "wind": "13 mph N",
-      "precip_pct": 96,
-      "detail": "Rain showers. Mostly cloudy, with a high near 49. Chance of precipitation is 100%."
+      "wind": "8 to 12 mph S",
+      "precip_pct": 100,
+      "detail": "Rain showers. Cloudy, with a high near 53. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+    },
+    {
+      "name": "Monday Night",
+      "temp": 29,
+      "unit": "F",
+      "wind": "8 to 13 mph W",
+      "precip_pct": 98,
+      "detail": "Rain showers before 10pm, then a chance of rain and snow showers between 10pm and 1am. Mostly cloudy, with a low around 29. Chance of precipitation is 100%."
+    },
+    {
+      "name": "Tuesday",
+      "temp": 39,
+      "unit": "F",
+      "wind": "7 to 13 mph W",
+      "precip_pct": 11,
+      "detail": "Partly sunny, with a high near 39."
     }
   ],
   "nws_place": "Middletown, KY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-12-11T06:26:03+00:00",
+  "forecast_updated": "2026-12-12T06:25:57+00:00",
   "alerts": []
 }
