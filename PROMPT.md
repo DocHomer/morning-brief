@@ -81,18 +81,28 @@ This applies to every segment, and especially to the team segments.
    (opponent, day, time ET, TV) and any one new item in a few sentences. Do not
    restate season stats, matchup previews or quotes already reported. In the
    offseason: draft, free agency, contracts, under the same rule.
-10. **Buffalo Bills** (~1 min): result/next game, injuries, key news.
-11. **U.S. Men's National Team** (~1.5 min): latest match result with
-   scorers, next match (opponent, date, time ET, TV/stream, venue), roster call-ups
-   and omissions, player injuries and club form of key players, head coach quotes,
-   FIFA ranking changes, World Cup qualifying or tournament context, and what
-   soccer reporters are noting. Between international windows, cover notable club
-   news for core players and any federation news. If there is truly nothing new,
-   say so in one sentence.
-12. **Cincinnati Bearcats** (~1 min): men's basketball and football.
+10. **Buffalo Bills** (only when there is news, up to ~1 min): same rule as the
+   Bengals. Cover it only when there is genuinely new news since the previous
+   episode, such as a game result, a new injury or status change, a roster move,
+   a trade or signing, a coaching change, or a notable new quote. If nothing has
+   changed, give just the next game (opponent, day, time ET, TV) in one sentence.
+   Do not restate stats, previews or quotes already reported.
+11. **U.S. Men's National Team** (only when there is news, up to ~1.5 min): same
+   rule as the Bengals. Cover it only when there is genuinely new news since the
+   previous episode: a match result with scorers, a roster announcement, an
+   injury, a coaching hire or change, a FIFA ranking change, federation news, or
+   notable club news for core players. When covering a new match or roster, include
+   the next match (opponent, date, time ET, TV/stream, venue). If nothing is new,
+   skip the segment entirely, or give the next match in one sentence if it is
+   within the next few days. Do not restate background already reported.
+12. **Cincinnati Bearcats** (only when there is news, up to ~1 min): men's
+   basketball and football, same rule as the Bengals. Cover results with scores,
+   rankings, injuries, coaching or significant recruiting/portal news only when it
+   is new since the previous episode. If nothing has changed, give just the next
+   game (opponent, day, time ET, TV) in one sentence.
 13. **Louisville Cardinals** (~1 min): men's basketball and football.
 14. **Kentucky Wildcats** (~1 min): men's basketball and football.
-   For 12–14: results with scores, next game (opponent, day, time ET, TV),
+   For 13–14: results with scores, next game (opponent, day, time ET, TV),
    rankings, injuries, recruiting/portal news when significant. When a sport is out
    of season, one sentence or skip.
 15. **Positive news** (~1 min): 2 genuinely uplifting true stories from the past
