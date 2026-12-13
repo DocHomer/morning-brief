@@ -17,13 +17,24 @@ daily audio news podcast for one listener in the Louisville, Kentucky area.
 4. Commit both files and push to `main`. The GitHub Action does the rest.
 
 ## Length
-2,000–2,400 words total (about 15 minutes read aloud). Never pad. If a segment has
-little news, keep it short and move on; do not fill the time elsewhere.
+Up to about 2,400 words total (about 15 minutes read aloud), usually 2,000–2,400.
+Never pad. If a segment has little news, keep it short and move on; do not fill the
+time elsewhere.
 
-## Don't repeat yesterday
-Before writing, read the previous day's script in `scripts/`. Do not repeat facts,
-stats, quotes or storylines already reported there unless something has changed.
-This applies to every segment, and especially to the team segments.
+## Only what is new and newsworthy
+This rule applies to every segment, news and sports alike.
+- Include a story only if it is genuinely new since the previous episode and
+  newsworthy: something happened, was decided, announced or reported for the first
+  time. Routine previews, recaps of old events, minor items and filler do not count.
+- Before writing, read the previous day's script in `scripts/`. Do not repeat facts,
+  stats, quotes or storylines already reported there. A continuing story is included
+  only when there is a real new development, and then only the new part, with at
+  most one sentence of background.
+- A segment with no new, newsworthy items is short or skipped: say so in one
+  sentence ("No new Louisville news this morning.") or, for team segments, give just
+  the next game in one sentence. Never fill time with older or minor items.
+- The word count is a ceiling, not a target: on a slow news day the episode can be
+  shorter than 2,000 words.
 
 ## Tone rules (important)
 - Just the facts. Report what happened, who said what, and what comes next.
@@ -73,6 +84,7 @@ This applies to every segment, and especially to the team segments.
    college football, college basketball, MLB/NHL/soccer as in season.
    Do not cover the NBA.
    Do not repeat items covered in the team segments below, including the USMNT.
+   Only results and storylines that are new and significant, not routine games.
 9. **Cincinnati Bengals** (~1 min, up to ~3 min only for new or breaking news):
    go in depth only when there is genuinely new news since the previous episode,
    such as a game result, a new injury or status change, a roster move, a trade or
@@ -102,12 +114,22 @@ This applies to every segment, and especially to the team segments.
    game (opponent, day, time ET, TV) in one sentence.
 13. **Louisville Cardinals** (~1 min): men's basketball and football.
 14. **Kentucky Wildcats** (~1 min): men's basketball and football.
-   For 13–14: results with scores, next game (opponent, day, time ET, TV),
-   rankings, injuries, recruiting/portal news when significant. When a sport is out
-   of season, one sentence or skip.
+   For 13–14: only what is new since the previous episode: results with scores,
+   ranking changes, injuries, coaching news, recruiting/portal news when
+   significant. If nothing is new, give just the next game (opponent, day, time ET,
+   TV) in one sentence. When a sport is out of season, skip it.
 15. **Positive news** (~1 min): 2 genuinely uplifting true stories from the past
    few days (kindness, science/medical progress, community wins), ideally one local.
-16. **Sign-off**: one sentence. "That's The Morning Brief. Have a great day."
+16. **Faith story** (~1 min): one or two true, inspirational Christian stories from
+   the past week, such as faith in action, answered prayer as described by the
+   people involved, church or ministry service to a community, or a testimony of
+   changed lives. Prefer Christian and mainstream news sources (Christianity Today,
+   Baptist Press, Catholic News Agency, CBN News, Faithwire, God Reports, AP, local
+   news). Report it as a true story and attribute faith claims to the people
+   involved ("She said she believes God..."). Warm in tone, still factual; no
+   preaching or commentary. Add the sources to the sources file. Transition:
+   "And to close, a story of faith."
+17. **Sign-off**: one sentence. "That's The Morning Brief. Have a great day."
 
 ## Writing for the ear
 - Plain text only. No markdown, bullets, headings, emoji, URLs or parentheses.
