@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-12T09:40:18+00:00",
+  "received_utc": "2026-12-13T09:40:16+00:00",
   "city": "Middletown",
   "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 35,
-      "unit": "F",
-      "wind": "9 mph S",
-      "precip_pct": 0,
-      "detail": "Clear, with a low around 35. South wind around 9 mph."
-    },
-    {
-      "name": "Saturday",
-      "temp": 56,
-      "unit": "F",
-      "wind": "9 to 16 mph S",
-      "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 56. South wind 9 to 16 mph."
-    },
-    {
-      "name": "Saturday Night",
-      "temp": 44,
+      "temp": 45,
       "unit": "F",
       "wind": "15 mph S",
-      "precip_pct": 92,
-      "detail": "Rain showers after 10pm. Mostly cloudy, with a low around 44. South wind around 15 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+      "precip_pct": 66,
+      "detail": "Rain showers likely. Mostly cloudy, with a low around 45. South wind around 15 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
     },
     {
       "name": "Sunday",
       "temp": 51,
       "unit": "F",
-      "wind": "3 to 13 mph S",
-      "precip_pct": 99,
-      "detail": "Rain showers. Cloudy, with a high near 51. South wind 3 to 13 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+      "wind": "2 to 12 mph S",
+      "precip_pct": 92,
+      "detail": "Rain showers. Cloudy, with a high near 51. South wind 2 to 12 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Sunday Night",
-      "temp": 44,
+      "temp": 45,
       "unit": "F",
-      "wind": "3 to 8 mph E",
-      "precip_pct": 99,
-      "detail": "Rain showers. Cloudy, with a low around 44. East wind 3 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+      "wind": "7 mph E",
+      "precip_pct": 98,
+      "detail": "Rain showers. Cloudy, with a low around 45. East wind around 7 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
     },
     {
       "name": "Monday",
-      "temp": 53,
+      "temp": 55,
       "unit": "F",
-      "wind": "8 to 12 mph S",
-      "precip_pct": 100,
-      "detail": "Rain showers. Cloudy, with a high near 53. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+      "wind": "7 to 10 mph SE",
+      "precip_pct": 94,
+      "detail": "Rain showers. Mostly cloudy, with a high near 55. Southeast wind 7 to 10 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
       "name": "Monday Night",
-      "temp": 29,
+      "temp": 32,
       "unit": "F",
-      "wind": "8 to 13 mph W",
-      "precip_pct": 98,
-      "detail": "Rain showers before 10pm, then a chance of rain and snow showers between 10pm and 1am. Mostly cloudy, with a low around 29. Chance of precipitation is 100%."
+      "wind": "12 mph W",
+      "precip_pct": 88,
+      "detail": "Rain showers before 4am, then a slight chance of rain and snow showers. Cloudy, with a low around 32. West wind around 12 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
     },
     {
       "name": "Tuesday",
       "temp": 39,
       "unit": "F",
-      "wind": "7 to 13 mph W",
-      "precip_pct": 11,
-      "detail": "Partly sunny, with a high near 39."
+      "wind": "10 mph W",
+      "precip_pct": 19,
+      "detail": "A slight chance of rain and snow showers. Mostly cloudy, with a high near 39. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    },
+    {
+      "name": "Tuesday Night",
+      "temp": 21,
+      "unit": "F",
+      "wind": "5 to 8 mph W",
+      "precip_pct": 19,
+      "detail": "A slight chance of snow showers before 7pm. Partly cloudy, with a low around 21. Chance of precipitation is 20%."
+    },
+    {
+      "name": "Wednesday",
+      "temp": 39,
+      "unit": "F",
+      "wind": "3 to 8 mph SW",
+      "precip_pct": 5,
+      "detail": "Sunny, with a high near 39."
     }
   ],
   "nws_place": "Middletown, KY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-12-12T06:25:57+00:00",
+  "forecast_updated": "2026-12-13T06:25:59+00:00",
   "alerts": []
 }
