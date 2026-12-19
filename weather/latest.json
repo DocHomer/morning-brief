@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-18T09:40:33+00:00",
+  "received_utc": "2026-12-19T09:40:29+00:00",
   "city": "Middletown",
   "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 30,
+      "temp": 28,
       "unit": "F",
-      "wind": "5 mph W",
+      "wind": "1 mph W",
       "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 30. West wind around 5 mph."
-    },
-    {
-      "name": "Friday",
-      "temp": 39,
-      "unit": "F",
-      "wind": "5 mph NW",
-      "precip_pct": 1,
-      "detail": "Partly sunny, with a high near 39. Northwest wind around 5 mph."
-    },
-    {
-      "name": "Friday Night",
-      "temp": 26,
-      "unit": "F",
-      "wind": "2 mph N",
-      "precip_pct": 2,
-      "detail": "Mostly cloudy, with a low around 26. North wind around 2 mph."
+      "detail": "A slight chance of snow showers before 5am. Cloudy, with a low around 28. West wind around 1 mph."
     },
     {
       "name": "Saturday",
-      "temp": 43,
+      "temp": 41,
       "unit": "F",
       "wind": "1 to 7 mph SW",
       "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 43. Southwest wind 1 to 7 mph."
+      "detail": "Sunny, with a high near 41. Southwest wind 1 to 7 mph."
     },
     {
       "name": "Saturday Night",
-      "temp": 32,
+      "temp": 31,
       "unit": "F",
       "wind": "6 to 9 mph S",
       "precip_pct": 0,
-      "detail": "Mostly clear, with a low around 32. South wind 6 to 9 mph."
+      "detail": "Partly cloudy, with a low around 31. South wind 6 to 9 mph."
     },
     {
       "name": "Sunday",
       "temp": 51,
       "unit": "F",
-      "wind": "13 mph SW",
-      "precip_pct": 0,
-      "detail": "Sunny, with a high near 51."
+      "wind": "9 to 16 mph SW",
+      "precip_pct": 1,
+      "detail": "Sunny, with a high near 51. Southwest wind 9 to 16 mph, with gusts as high as 26 mph."
     },
     {
       "name": "Sunday Night",
       "temp": 34,
       "unit": "F",
-      "wind": "5 to 8 mph SW",
+      "wind": "5 to 12 mph SW",
       "precip_pct": 0,
-      "detail": "Mostly clear, with a low around 34."
+      "detail": "Mostly clear, with a low around 34. Southwest wind 5 to 12 mph."
     },
     {
       "name": "Monday",
-      "temp": 55,
+      "temp": 54,
       "unit": "F",
-      "wind": "6 to 9 mph S",
+      "wind": "6 mph S",
       "precip_pct": 0,
-      "detail": "Sunny, with a high near 55."
+      "detail": "Sunny, with a high near 54."
+    },
+    {
+      "name": "Monday Night",
+      "temp": 39,
+      "unit": "F",
+      "wind": "9 mph S",
+      "precip_pct": 0,
+      "detail": "Mostly clear, with a low around 39."
+    },
+    {
+      "name": "Tuesday",
+      "temp": 61,
+      "unit": "F",
+      "wind": "9 to 13 mph S",
+      "precip_pct": 19,
+      "detail": "A slight chance of rain showers after 1pm. Mostly sunny, with a high near 61. Chance of precipitation is 20%."
     }
   ],
   "nws_place": "Middletown, KY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-12-18T07:25:59+00:00",
+  "forecast_updated": "2026-12-19T06:25:54+00:00",
   "alerts": []
 }
