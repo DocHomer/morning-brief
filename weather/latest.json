@@ -1,76 +1,76 @@
 {
-  "received_utc": "2026-12-21T09:40:18+00:00",
+  "received_utc": "2026-12-22T09:40:19+00:00",
   "city": "Middletown",
   "state": "KY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 36,
-      "unit": "F",
-      "wind": "8 mph SW",
-      "precip_pct": 1,
-      "detail": "Clear, with a low around 36. Southwest wind around 8 mph."
-    },
-    {
-      "name": "Monday",
-      "temp": 57,
-      "unit": "F",
-      "wind": "6 mph SW",
-      "precip_pct": 1,
-      "detail": "Sunny, with a high near 57. Southwest wind around 6 mph."
-    },
-    {
-      "name": "Monday Night",
       "temp": 39,
       "unit": "F",
-      "wind": "5 to 8 mph S",
-      "precip_pct": 1,
-      "detail": "Partly cloudy, with a low around 39. South wind 5 to 8 mph."
+      "wind": "6 mph S",
+      "precip_pct": 0,
+      "detail": "Mostly clear, with a low around 39. South wind around 6 mph."
     },
     {
       "name": "Tuesday",
       "temp": 61,
       "unit": "F",
-      "wind": "8 to 14 mph S",
+      "wind": "6 to 12 mph S",
       "precip_pct": 0,
-      "detail": "Sunny, with a high near 61. South wind 8 to 14 mph."
+      "detail": "Sunny, with a high near 61. South wind 6 to 12 mph, with gusts as high as 23 mph."
     },
     {
       "name": "Tuesday Night",
       "temp": 49,
       "unit": "F",
-      "wind": "9 to 18 mph SE",
-      "precip_pct": 100,
-      "detail": "Rain showers after 7pm. Mostly cloudy, with a low around 49. Southeast wind 9 to 18 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+      "wind": "7 to 15 mph SE",
+      "precip_pct": 99,
+      "detail": "Rain showers after 11pm. Mostly cloudy, with a low around 49. Southeast wind 7 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Wednesday",
       "temp": 64,
       "unit": "F",
-      "wind": "20 mph S",
-      "precip_pct": 100,
-      "detail": "Rain showers before 1pm, then showers and thunderstorms. Cloudy, with a high near 64. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+      "wind": "15 to 18 mph S",
+      "precip_pct": 85,
+      "detail": "Rain showers likely before 11am, then showers and thunderstorms. Mostly cloudy, with a high near 64. South wind 15 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible."
     },
     {
       "name": "Wednesday Night",
-      "temp": 30,
+      "temp": 31,
       "unit": "F",
-      "wind": "16 to 20 mph SW",
-      "precip_pct": 84,
-      "detail": "Showers and thunderstorms before 1am. Mostly cloudy, with a low around 30. Chance of precipitation is 80%."
+      "wind": "18 mph SW",
+      "precip_pct": 91,
+      "detail": "Showers and thunderstorms before 4am, then a slight chance of rain and snow showers. Mostly cloudy, with a low around 31. Southwest wind around 18 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Thursday",
-      "temp": 34,
+      "temp": 33,
       "unit": "F",
-      "wind": "20 mph SW",
-      "precip_pct": 14,
-      "detail": "Partly sunny, with a high near 34."
+      "wind": "17 mph W",
+      "precip_pct": 19,
+      "detail": "A chance of rain and snow showers. Mostly cloudy, with a high near 33. Chance of precipitation is 20%."
+    },
+    {
+      "name": "Thursday Night",
+      "temp": 25,
+      "unit": "F",
+      "wind": "14 mph W",
+      "precip_pct": 4,
+      "detail": "A chance of snow showers before 7pm. Mostly cloudy, with a low around 25."
+    },
+    {
+      "name": "Christmas Day",
+      "temp": 39,
+      "unit": "F",
+      "wind": "15 mph SW",
+      "precip_pct": 0,
+      "detail": "Sunny, with a high near 39."
     }
   ],
   "nws_place": "Middletown, KY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-12-21T06:26:01+00:00",
+  "forecast_updated": "2026-12-22T06:26:06+00:00",
   "alerts": []
 }
