@@ -1,76 +1,78 @@
 {
-  "received_utc": "2026-12-27T09:40:13+00:00",
-  "city": "Middletown",
-  "state": "KY",
+  "received_utc": "2026-12-28T09:40:15+00:00",
+  "city": "Elmira",
+  "state": "NY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 35,
+      "temp": 31,
       "unit": "F",
-      "wind": "5 mph S",
-      "precip_pct": 10,
-      "detail": "Scattered rain showers. Mostly cloudy, with a low around 35. South wind around 5 mph."
-    },
-    {
-      "name": "Sunday",
-      "temp": 47,
-      "unit": "F",
-      "wind": "5 mph N",
-      "precip_pct": 20,
-      "detail": "Scattered rain showers between 10am and 5pm. Mostly cloudy, with a high near 47. North wind around 5 mph. Chance of precipitation is 20%."
-    },
-    {
-      "name": "Sunday Night",
-      "temp": 35,
-      "unit": "F",
-      "wind": "7 mph NW",
-      "precip_pct": 6,
-      "detail": "Partly cloudy, with a low around 35. Northwest wind around 7 mph."
+      "wind": "1 mph N",
+      "precip_pct": 56,
+      "detail": "Rain and snow likely. Cloudy, with a low around 31. North wind around 1 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
     },
     {
       "name": "Monday",
-      "temp": 45,
+      "temp": 37,
       "unit": "F",
-      "wind": "7 mph N",
-      "precip_pct": 0,
-      "detail": "Partly sunny, with a high near 45. North wind around 7 mph."
+      "wind": "3 to 15 mph N",
+      "precip_pct": 95,
+      "detail": "Rain and snow before noon, then rain and snow between noon and 4pm, then rain and snow. Cloudy, with a high near 37. North wind 3 to 15 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Monday Night",
-      "temp": 32,
+      "temp": 31,
       "unit": "F",
-      "wind": "3 mph N",
-      "precip_pct": 6,
-      "detail": "Mostly cloudy, with a low around 32. North wind around 3 mph."
+      "wind": "14 mph N",
+      "precip_pct": 90,
+      "detail": "Rain and snow. Cloudy, with a low around 31. North wind around 14 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible."
     },
     {
       "name": "Tuesday",
-      "temp": 46,
+      "temp": 39,
       "unit": "F",
-      "wind": "2 to 7 mph NW",
-      "precip_pct": 10,
-      "detail": "Partly sunny, with a high near 46."
+      "wind": "6 to 13 mph NW",
+      "precip_pct": 17,
+      "detail": "A slight chance of snow before 7am, then a slight chance of snow showers between 7am and 9am. Mostly cloudy, with a high near 39. Northwest wind 6 to 13 mph, with gusts as high as 26 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible."
     },
     {
       "name": "Tuesday Night",
-      "temp": 28,
+      "temp": 27,
       "unit": "F",
-      "wind": "1 to 5 mph W",
-      "precip_pct": 3,
-      "detail": "Partly cloudy, with a low around 28."
+      "wind": "3 to 8 mph NW",
+      "precip_pct": 43,
+      "detail": "A chance of snow showers after 7pm. Cloudy, with a low around 27. Northwest wind 3 to 8 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible."
     },
     {
       "name": "Wednesday",
-      "temp": 47,
+      "temp": 36,
       "unit": "F",
-      "wind": "3 mph SW",
+      "wind": "7 to 12 mph NW",
+      "precip_pct": 43,
+      "detail": "A chance of snow showers before 7am. Partly sunny, with a high near 36. Chance of precipitation is 40%. Little or no snow accumulation expected."
+    },
+    {
+      "name": "Wednesday Night",
+      "temp": 22,
+      "unit": "F",
+      "wind": "1 to 6 mph NW",
       "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 47."
+      "detail": "Partly cloudy, with a low around 22."
+    },
+    {
+      "name": "Thursday",
+      "temp": 42,
+      "unit": "F",
+      "wind": "0 to 3 mph W",
+      "precip_pct": 0,
+      "detail": "Mostly sunny, with a high near 42."
     }
   ],
-  "nws_place": "Middletown, KY",
-  "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.2&lon=-85.5",
-  "forecast_updated": "2026-12-27T06:26:01+00:00",
-  "alerts": []
+  "nws_place": "Elmira, NY",
+  "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.1&lon=-76.8",
+  "forecast_updated": "2026-12-28T09:13:57+00:00",
+  "alerts": [
+    "Winter Weather Advisory issued December 28 at 1:45AM EST until December 29 at 1:00PM EST by NWS Binghamton NY"
+  ]
 }
