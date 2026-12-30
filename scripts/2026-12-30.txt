@@ -1,0 +1,81 @@
+Good morning, this is The Morning Brief for Wednesday, December 30. Today: the United States defends its strikes on Cuba at an emergency U.N. Security Council meeting, Google says a hacker stole code from two of its Gemini A.I. models, Kentucky's quarterback heads for the transfer portal on the eve of the Music City Bowl, and Louisville plays Auburn in the Gator Bowl this morning.
+
+First, the weather.
+
+In Elmira, New York, the National Weather Service office in Binghamton issued a special weather statement just after midnight. It is cloudy early this morning, with temperatures in the mid 20s. Today turns mostly sunny, with a high near 34 degrees and a light breeze. Tonight is mostly cloudy, with a low around 21. Thursday, New Year's Eve, looks mostly sunny, with a high near 38 and a low around 21. New Year's Day is mostly cloudy, with a high near 40, and a 30 percent chance of snow showers after 1 a.m. Friday night, with a low around 27. And Saturday brings a 30 percent chance of snow showers in the morning, with a high near 36.
+
+Turning to world news.
+
+The United States defended its strikes on Cuba at an emergency meeting of the U.N. Security Council on Tuesday. U.S. Ambassador Mike Waltz said, "Yesterday, President Trump did his duty," and said the president "is not going to wait until an enemy of the United States conducts a military buildup." Secretary-General Antonio Guterres said, "I condemn this attack, which is in violation of international law," and urged all sides to step back from further military action. Guterres said it will likely be his last address to the Council. His term ends Thursday. China's ambassador, Fu Cong, and Russia's ambassador, Vassily Nebenzia, criticized the strikes, and Britain's representative said the U.K. has not seen evidence that would justify the action under international law. Colombia's ambassador backed the strike. Cuba's ambassador called the U.S. claims false and said Cuba's armed forces are in a state of full combat readiness. The meeting ended without a vote. The Kremlin said President Vladimir Putin expressed solidarity with Cuba in a call with President Miguel Diaz-Canel.
+
+In the Strait of Hormuz, U.S. Central Command says it destroyed an Iranian sea drone it suspected of trying to lay mines. India's shipping minister said an Indian sailor was killed when a drone hit the tanker Ocean Freedom, which had 17 Indian crew members aboard. Brent crude, the international oil benchmark, rose above 91 dollars a barrel.
+
+In Yemen, Houthi-run media and Reuters report a Saudi strike on the Red Sea port of Mocha killed at least 10 people. The Houthi-led government in Sanaa says Saudi warplanes carried out more than 150 strikes in a single day.
+
+And in Finland, President Alexander Stubb said he spoke with Vladimir Putin for about 45 minutes, and that Putin called a Russian cruise missile that crossed into Finland a "technical malfunction." Finnish jets shot the missile down last week. Stubb said, "Russia bears full responsibility for what happened."
+
+Now, news from around the country.
+
+In Washington, Senate Democratic Leader Chuck Schumer and House Democratic Leader Hakeem Jeffries said Congress was not consulted before the Cuba strikes. Schumer said, "The presidency is not a license to wage war on a whim." Jeffries said House Democrats will bring a war powers resolution next week. Senator Chris Coons said Secretary of State Marco Rubio has agreed to testify in January. Democrats who were briefed said they heard nothing to show the U.S. faced imminent danger. The administration has said Cuba was building attack drones and missiles that posed a direct threat. The State Department also raised its Cuba travel advisory to Level 3, citing unrest.
+
+The Energy Department says the Strategic Petroleum Reserve, the government's emergency oil supply, is at its lowest level since records began in 1982.
+
+Now, Kentucky news.
+
+Governor Andy Beshear says Kentucky set records for economic development in 2026. His office says companies announced more than 24 billion dollars in private investment and more than 9,200 full-time jobs this year. The governor's office says the average wage for those new jobs is about 35 dollars and 50 cents an hour before benefits, up 20 percent from last year. Beshear said, "These records aren't just statistics; they're better opportunities and brighter futures for our hardworking Kentucky families." Projects named include a 2 billion dollar Ford Energy investment in Hardin County and a 1 billion dollar investment at Ford's Kentucky Truck Plant in Louisville.
+
+Now, Louisville news.
+
+Louisville Metro Police say human remains were found at a creek near Champions Park on River Road around 1 p.m. Tuesday. The Homicide Unit is investigating.
+
+And a 45-year-old man held at Louisville Metro Corrections died at a hospital early Tuesday after what the department called a medical emergency. He had been in custody since December 21st. The jail's Professional Standards Unit and L.M.P.D.'s Public Integrity Unit are investigating.
+
+Now, the latest in artificial intelligence.
+
+Google says a hacker stole code from two of its A.I. models, Gemini 4 Hydrogen and Gemini 4 Carbon. In a blog post Tuesday, Google said the attacker used "a vulnerability involving an employee credential" to get into a cloud testing environment on December 24th and 25th. Google said it found "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data," and said it is working with law enforcement. Reuters reports Google did not say whether the model's weights, the learned settings that make a model work, were taken. Alphabet shares fell nearly 2 percent.
+
+Anthropic, the maker of Claude, says it has removed a hidden fraud-prevention test from its Claude desktop and mobile apps. The test was found by an outside group that examines software code. Anthropic says it ran from December 15th to 27th on fewer than 10 percent of personal accounts using the desktop app, and collected device details such as hardware identifiers, antivirus status and V.P.N. use, to find fake accounts being resold. The company says it did not read chats or documents and is deleting the data, and that the code was broader than the test required. Anthropic engineer Addy Osmani apologized, saying it was "something we should have been way more transparent about."
+
+And Reuters reports that seven former researchers at OpenAI and Anthropic have given sworn statements in a lawsuit brought by the attorneys general of four states, including Kentucky. The researchers say the companies weakened safety standards before releasing new models. The states want advanced A.I. releases paused until an independent review finds them safe. OpenAI called the accounts a mischaracterization. Anthropic denied rushing development and said independent testing of advanced models should be required by law.
+
+Now, around the sports world.
+
+In the Pop-Tarts Bowl, Oklahoma State beat Clemson 44 to 21. Caleb Hawkins ran for 137 yards and scored three touchdowns, and freshman Broderick Vehrs threw two touchdown passes in his first start. Clemson kicker Nolan Hauser made his 32nd and 33rd field goals of the season, a new N.C.A.A. single-season record. Dabo Swinney said he was "really embarrassed by our performance." And in the Birmingham Bowl, South Carolina came back to beat East Carolina 35 to 27. LaNorris Sellers threw for 258 yards, ran for 85, and broke South Carolina's career record for total yards, which had stood since 1989.
+
+Now, the Bengals.
+
+On Tuesday's injury report, Joe Burrow, with a rib injury, and Chase Brown, with an ankle injury, were full participants in practice. Dax Hill, Shemar Stewart, Cedric Johnson, linebacker Swayze Bozeman and guard Dalton Risner, who is sick, did not practice. For Baltimore, safety Kyle Hamilton, safety Jaylinn Hawkins and tackle Ronnie Stanley did not practice in an estimated report. The Bengals host the Ravens tomorrow night at 8:15 p.m. Eastern on Prime Video.
+
+Now, the Bills.
+
+Buffalo plays at Miami on Sunday on CBS. The Dolphins placed quarterback Malik Willis on injured reserve Tuesday, ending his season. He needs core muscle surgery.
+
+Now, the U.S. Men's National Team.
+
+New head coach Roberto Martinez, who signed with U.S. Soccer on December 21st, is on his first scouting trip in Europe, The Sporting News reports. He watched Cameron Carter-Vickers play for Celtic, and on Tuesday saw Middlesbrough beat Bolton 3 to 2, with Sebastian Berhalter scoring the winning goal and Max Arfsten and Aidan Morris also starting. Martinez's first match in charge is against Mexico in March.
+
+Now, the Cincinnati Bearcats.
+
+Cincinnati beat Bethune-Cookman 94 to 59 Tuesday night for its 11th straight win. Elijah Perryman and Eric Mahaffey each scored 14, and Mahaffey made all five of his shots. M.J. Collins Jr. added 13, and the bench scored 53. The Bearcats are 13 and 1 and open Big 12 play against 16th-ranked Texas Tech at noon Saturday at Fifth Third Arena.
+
+Now, the Louisville Cardinals.
+
+Louisville plays 23rd-ranked Auburn in the Gator Bowl in Jacksonville this morning at 11:30 Eastern on ESPN. Starting quarterback Lincoln Kienholz is out with an injury, and coach Jeff Brohm says Davin Wydner and Briggs Cherry will play quarterback. The two combined for seven passing attempts this season. Leading rusher Isaac Brown is also out.
+
+In basketball, Louisville, at 9 and 4, opens A.C.C. play at Virginia Tech tonight at 8 Eastern on The CW. Coach Pat Kelsey said freshman guard Isaac Ellis will not play because of an ankle injury, and guard Seth Trimble is a game-time decision.
+
+And the Kentucky Wildcats.
+
+Quarterback Kenny Minchey is expected to enter the transfer portal and miss today's Music City Bowl against Penn State, ESPN's Max Olson reports. Kentucky Sports Radio first reported the plan. ESPN reports freshman Matt Ponatoski is in line to make his first career start. Coach Will Stein said Minchey had been cleared to play and said, "So we will see." Minchey threw for 2,572 yards this season. Number 24 Kentucky and Penn State kick off at 3 p.m. Eastern on ESPN in Nashville.
+
+And finally, some good news.
+
+A low-cost incubator for premature babies is now in use in 37 countries, the Good News Network reports. The IncuNest was developed by the nonprofit Medical Open World. It costs about 350 euros in materials and can run on a car battery. More than 300 have been handed out, and they have cared for more than 5,000 premature infants in places like Peru, Senegal, Lebanon and India.
+
+And at the Metro Richmond Zoo in Virginia, a male pygmy hippo was born December 21st, weighing 13 pounds, The Guardian reports.
+
+And to close, a story of faith.
+
+In Coweta, Oklahoma, First Baptist Church held a week of outreach it called "One Week, One Mission," Baptist Press reports. Fifty volunteers fed police officers, firefighters and local officials, threw block parties, and ended the week with an outdoor worship concert in the church parking lot. Volunteers talked about the church only if someone asked. Associate pastor Blake Taylor said, "Our goal wasn't to promote the church; we just wanted to help the community." He said he believes the church had more conversations about the Gospel than ever before, and that other churches in town began asking for advice and working together. Taylor said, "The unity from the outreach is more important than the outreach itself."
+
+That's The Morning Brief. Have a great day.
