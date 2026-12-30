@@ -1,40 +1,24 @@
 {
-  "received_utc": "2026-12-29T09:40:15+00:00",
+  "received_utc": "2026-12-30T09:40:19+00:00",
   "city": "Elmira",
   "state": "NY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 32,
+      "temp": 24,
       "unit": "F",
-      "wind": "13 mph NW",
-      "precip_pct": 61,
-      "detail": "Snow showers likely. Cloudy, with a low around 32. Northwest wind around 13 mph, with gusts as high as 28 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible."
-    },
-    {
-      "name": "Tuesday",
-      "temp": 36,
-      "unit": "F",
-      "wind": "6 to 13 mph NW",
-      "precip_pct": 8,
-      "detail": "Cloudy, with a high near 36. Northwest wind 6 to 13 mph, with gusts as high as 25 mph. New snow accumulation of less than half an inch possible."
-    },
-    {
-      "name": "Tuesday Night",
-      "temp": 26,
-      "unit": "F",
-      "wind": "3 to 7 mph NW",
-      "precip_pct": 21,
-      "detail": "A slight chance of snow showers between midnight and 2am. Cloudy, with a low around 26. Northwest wind 3 to 7 mph. Chance of precipitation is 20%."
+      "wind": "7 mph NW",
+      "precip_pct": 5,
+      "detail": "Cloudy, with a low around 24. Northwest wind around 7 mph."
     },
     {
       "name": "Wednesday",
-      "temp": 33,
+      "temp": 34,
       "unit": "F",
-      "wind": "6 to 12 mph NW",
-      "precip_pct": 4,
-      "detail": "Partly sunny, with a high near 33. Northwest wind 6 to 12 mph."
+      "wind": "6 to 9 mph NW",
+      "precip_pct": 0,
+      "detail": "Mostly sunny, with a high near 34. Northwest wind 6 to 9 mph."
     },
     {
       "name": "Wednesday Night",
@@ -42,37 +26,53 @@
       "unit": "F",
       "wind": "0 to 5 mph NW",
       "precip_pct": 0,
-      "detail": "Partly cloudy, with a low around 21. Northwest wind 0 to 5 mph."
+      "detail": "Mostly cloudy, with a low around 21. Northwest wind 0 to 5 mph."
     },
     {
       "name": "Thursday",
-      "temp": 37,
+      "temp": 38,
       "unit": "F",
       "wind": "1 mph NW",
       "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 37."
+      "detail": "Mostly sunny, with a high near 38. Northwest wind around 1 mph."
     },
     {
       "name": "Thursday Night",
-      "temp": 22,
+      "temp": 21,
       "unit": "F",
       "wind": "0 mph",
       "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 22."
+      "detail": "Partly cloudy, with a low around 21. Wind around 0 mph."
     },
     {
       "name": "New Year's Day",
-      "temp": 38,
+      "temp": 40,
       "unit": "F",
-      "wind": "2 mph SW",
-      "precip_pct": 9,
-      "detail": "Mostly cloudy, with a high near 38."
+      "wind": "0 to 3 mph S",
+      "precip_pct": 3,
+      "detail": "Mostly cloudy, with a high near 40."
+    },
+    {
+      "name": "Friday Night",
+      "temp": 27,
+      "unit": "F",
+      "wind": "1 mph NW",
+      "precip_pct": 28,
+      "detail": "A chance of snow showers after 1am. Mostly cloudy, with a low around 27. Chance of precipitation is 30%."
+    },
+    {
+      "name": "Saturday",
+      "temp": 36,
+      "unit": "F",
+      "wind": "0 to 6 mph NW",
+      "precip_pct": 28,
+      "detail": "A chance of snow showers before 1pm. Mostly cloudy, with a high near 36. Chance of precipitation is 30%."
     }
   ],
   "nws_place": "Elmira, NY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.1&lon=-76.8",
-  "forecast_updated": "2026-12-29T06:30:22+00:00",
+  "forecast_updated": "2026-12-30T06:30:22+00:00",
   "alerts": [
-    "Winter Weather Advisory issued December 29 at 3:19AM EST until December 29 at 1:00PM EST by NWS Binghamton NY"
+    "Special Weather Statement issued December 30 at 12:14AM EST by NWS Binghamton NY"
   ]
 }
