@@ -1,27 +1,11 @@
 {
-  "received_utc": "2026-12-31T09:40:25+00:00",
+  "received_utc": "2027-01-01T09:40:12+00:00",
   "city": "Elmira",
   "state": "NY",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 21,
-      "unit": "F",
-      "wind": "1 mph NW",
-      "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 21. Northwest wind around 1 mph."
-    },
-    {
-      "name": "Thursday",
-      "temp": 39,
-      "unit": "F",
-      "wind": "1 mph N",
-      "precip_pct": 1,
-      "detail": "Mostly cloudy, with a high near 39. North wind around 1 mph."
-    },
-    {
-      "name": "Thursday Night",
       "temp": 20,
       "unit": "F",
       "wind": "0 mph",
@@ -30,47 +14,63 @@
     },
     {
       "name": "New Year's Day",
-      "temp": 41,
+      "temp": 40,
       "unit": "F",
       "wind": "0 to 3 mph S",
-      "precip_pct": 0,
-      "detail": "Mostly cloudy, with a high near 41. South wind 0 to 3 mph."
+      "precip_pct": 1,
+      "detail": "Mostly cloudy, with a high near 40. South wind 0 to 3 mph."
     },
     {
       "name": "Friday Night",
-      "temp": 28,
+      "temp": 27,
       "unit": "F",
-      "wind": "1 mph SW",
-      "precip_pct": 38,
-      "detail": "A chance of snow showers after 7pm. Cloudy, with a low around 28. Southwest wind around 1 mph. Chance of precipitation is 40%."
+      "wind": "1 mph NE",
+      "precip_pct": 66,
+      "detail": "Snow showers likely after 10pm. Cloudy, with a low around 27. Northeast wind around 1 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible."
     },
     {
       "name": "Saturday",
-      "temp": 35,
+      "temp": 34,
       "unit": "F",
-      "wind": "0 to 8 mph N",
-      "precip_pct": 24,
-      "detail": "A slight chance of snow showers before 7am. Mostly cloudy, with a high near 35. Chance of precipitation is 20%."
+      "wind": "1 to 8 mph N",
+      "precip_pct": 27,
+      "detail": "A chance of snow showers before 9am. Mostly cloudy, with a high near 34. North wind 1 to 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
     },
     {
       "name": "Saturday Night",
       "temp": 20,
       "unit": "F",
-      "wind": "2 to 6 mph N",
-      "precip_pct": 4,
-      "detail": "Mostly cloudy, with a low around 20."
+      "wind": "1 to 6 mph N",
+      "precip_pct": 0,
+      "detail": "Mostly cloudy, with a low around 20. North wind 1 to 6 mph."
     },
     {
       "name": "Sunday",
-      "temp": 32,
+      "temp": 33,
       "unit": "F",
-      "wind": "5 mph N",
+      "wind": "3 mph N",
       "precip_pct": 0,
-      "detail": "Mostly sunny, with a high near 32."
+      "detail": "Sunny, with a high near 33."
+    },
+    {
+      "name": "Sunday Night",
+      "temp": 17,
+      "unit": "F",
+      "wind": "1 mph N",
+      "precip_pct": 0,
+      "detail": "Mostly clear, with a low around 17."
+    },
+    {
+      "name": "Monday",
+      "temp": 39,
+      "unit": "F",
+      "wind": "1 mph E",
+      "precip_pct": 0,
+      "detail": "Sunny, with a high near 39."
     }
   ],
   "nws_place": "Elmira, NY",
   "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.1&lon=-76.8",
-  "forecast_updated": "2026-12-31T06:30:20+00:00",
+  "forecast_updated": "2027-01-01T06:30:22+00:00",
   "alerts": []
 }
