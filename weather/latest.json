@@ -1,76 +1,76 @@
 {
-  "received_utc": "2027-01-01T09:40:12+00:00",
-  "city": "Elmira",
-  "state": "NY",
+  "received_utc": "2027-01-02T09:40:11+00:00",
+  "city": "Beachwood",
+  "state": "OH",
   "source": "National Weather Service",
   "periods": [
     {
       "name": "Overnight",
-      "temp": 20,
+      "temp": 33,
       "unit": "F",
-      "wind": "0 mph",
-      "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 20. Wind around 0 mph."
-    },
-    {
-      "name": "New Year's Day",
-      "temp": 40,
-      "unit": "F",
-      "wind": "0 to 3 mph S",
-      "precip_pct": 1,
-      "detail": "Mostly cloudy, with a high near 40. South wind 0 to 3 mph."
-    },
-    {
-      "name": "Friday Night",
-      "temp": 27,
-      "unit": "F",
-      "wind": "1 mph NE",
-      "precip_pct": 66,
-      "detail": "Snow showers likely after 10pm. Cloudy, with a low around 27. Northeast wind around 1 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible."
+      "wind": "8 mph N",
+      "precip_pct": 17,
+      "detail": "A slight chance of snow. Mostly cloudy, with a low around 33. North wind around 8 mph. Chance of precipitation is 20%."
     },
     {
       "name": "Saturday",
-      "temp": 34,
+      "temp": 39,
       "unit": "F",
-      "wind": "1 to 8 mph N",
-      "precip_pct": 27,
-      "detail": "A chance of snow showers before 9am. Mostly cloudy, with a high near 34. North wind 1 to 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible."
+      "wind": "6 to 9 mph N",
+      "precip_pct": 17,
+      "detail": "A slight chance of snow before 8am. Partly sunny, with a high near 39. North wind 6 to 9 mph. Chance of precipitation is 20%."
     },
     {
       "name": "Saturday Night",
-      "temp": 20,
+      "temp": 26,
       "unit": "F",
-      "wind": "1 to 6 mph N",
+      "wind": "1 to 6 mph NE",
       "precip_pct": 0,
-      "detail": "Mostly cloudy, with a low around 20. North wind 1 to 6 mph."
+      "detail": "Partly cloudy, with a low around 26. Northeast wind 1 to 6 mph."
     },
     {
       "name": "Sunday",
-      "temp": 33,
+      "temp": 41,
       "unit": "F",
-      "wind": "3 mph N",
+      "wind": "1 to 5 mph E",
       "precip_pct": 0,
-      "detail": "Sunny, with a high near 33."
+      "detail": "Sunny, with a high near 41. East wind 1 to 5 mph."
     },
     {
       "name": "Sunday Night",
-      "temp": 17,
+      "temp": 28,
       "unit": "F",
-      "wind": "1 mph N",
+      "wind": "5 to 8 mph E",
       "precip_pct": 0,
-      "detail": "Mostly clear, with a low around 17."
+      "detail": "Clear, with a low around 28. East wind 5 to 8 mph."
     },
     {
       "name": "Monday",
-      "temp": 39,
+      "temp": 46,
       "unit": "F",
-      "wind": "1 mph E",
+      "wind": "8 mph SE",
       "precip_pct": 0,
-      "detail": "Sunny, with a high near 39."
+      "detail": "Mostly sunny, with a high near 46."
+    },
+    {
+      "name": "Monday Night",
+      "temp": 33,
+      "unit": "F",
+      "wind": "7 mph SE",
+      "precip_pct": 0,
+      "detail": "Mostly cloudy, with a low around 33."
+    },
+    {
+      "name": "Tuesday",
+      "temp": 47,
+      "unit": "F",
+      "wind": "8 mph S",
+      "precip_pct": 7,
+      "detail": "Partly sunny, with a high near 47."
     }
   ],
-  "nws_place": "Elmira, NY",
-  "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.1&lon=-76.8",
-  "forecast_updated": "2027-01-01T06:30:22+00:00",
+  "nws_place": "Beachwood, OH",
+  "source_url": "https://forecast.weather.gov/MapClick.php?lat=41.5&lon=-81.5",
+  "forecast_updated": "2027-01-02T07:47:08+00:00",
   "alerts": []
 }
