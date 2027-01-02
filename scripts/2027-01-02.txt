@@ -1,0 +1,85 @@
+Good morning, this is The Morning Brief for Saturday, January 2. Today: the United States and Israel launch new strikes on Iran and Iran fires missiles at Israel, Democrats say they will move to end the war when they take control of Congress on Sunday, Notre Dame and Georgia reach the College Football Playoff semifinals while the Rose Bowl is pushed to today, and Joe Burrow's status for Week 18 is up in the air.
+
+First, the weather.
+
+In Beachwood, Ohio, there are no weather alerts this morning. There is a slight chance of snow before 8 a.m., then partly sunny skies, with a high near 39 degrees and a light north wind. Tonight is partly cloudy, with a low around 26. Sunday is sunny, with a high near 41 and a low around 28. Monday is mostly sunny, with a high near 46 and a low around 33. And Tuesday is partly sunny, with a high near 47.
+
+Turning to world news.
+
+The United States and Israel launched major new airstrikes on Iran overnight Friday into Saturday, resuming the war that began last February. Israel's military said it struck military commanders, missile launch sites and air defense systems, and said, "We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it." U.S. Central Command said the U.S. dropped a GBU-43, its largest non-nuclear bomb, on an island used by Iran's Revolutionary Guard. Iran's atomic energy agency said the Fordow nuclear site was attacked, and Iranian state TV said there was no risk of radioactive contamination.
+
+President Trump told The New York Times there was a "50-50, maybe 70-30" chance that Iran's supreme leader, Mojtaba Khamenei, and the Revolutionary Guard commander were killed, and said, "We'll know maybe within 24 or 48 hours." Their fate has not been confirmed. The White House released declassified intelligence it says shows Iranian plans to assassinate U.S. officials. Defense Secretary Pete Hegseth said, "The United States will not stand idly by while our people are threatened." Israeli Prime Minister Gadi Eisenkot said diplomacy with Tehran had been exhausted and warned the campaign could be prolonged.
+
+Iran fired dozens of ballistic missiles at Israel. Israel's Magen David Adom rescue service said 40 people were treated, most with minor injuries suffered on the way to shelters. Iran's Revolutionary Guard said, "The enemy chose to start this war, but by the grace of God, the timing and manner of its end will be in our hands." Iranian media reported two people killed in Mashhad, including a two-year-old boy, and four killed in Bandar Abbas. Saudi Arabia said it shot down five ballistic missiles and called for a return to mediation. The Revolutionary Guard said it is barring oil tankers from docking at terminals in the Gulf starting this morning. Oil markets are closed for the holiday and reopen Sunday evening.
+
+In Gaza, health officials said Israeli strikes on New Year's Day killed at least 14 people, including children, the Associated Press reports.
+
+In Cuba, opposition activist Manuel Cuesta Morua was released after 57 hours in custody and placed under house arrest, AP reports. He was one of seven activists and religious leaders detained after this week's U.S. strike in Havana.
+
+And several new rules took effect in Europe on New Year's Day. Greece now bars children under 15 from social media, the first European Union country to set such an age limit, Euronews reports. The European Union's ban on imports of Russian liquefied natural gas also took full effect.
+
+Now, news from around the country.
+
+Democrats, who take control of both chambers of Congress when the new session convenes Sunday, said they will move quickly to end the war with Iran. Incoming House Speaker Hakeem Jeffries said, "We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans." Incoming Senate Majority Leader Chuck Schumer said Democrats "will use every constitutional tool." The Associated Press reports the House is expected to vote within its first 100 hours on a war powers resolution directing the removal of U.S. forces from hostilities against Iran, and Democrats are preparing similar resolutions on Cuba. Incoming Senate Foreign Relations chairman Chris Coons said, "The time of operating without a congressional check is coming to an end." Republican Senator Tom Cotton of Arkansas said, "President Trump is right that he has a duty to confront this threat. Iran can never be allowed to develop nuclear, biological, or chemical weapons." The AP reported that other top Republicans did not immediately comment.
+
+In Southern California, a powerful storm forced the first weather-related postponement of the Rose Parade in its history. Organizers say the parade steps off this morning at 8 a.m. Pacific time with all of its floats, bands and equestrian units. The National Weather Service confirmed a tornado touched down in Altadena during the New Year's Eve storm, with winds of at least 75 miles per hour. It rolled a trailer about 50 feet. No injuries were reported. The trailer's occupant, Neil Smith, had lost his home in the 2025 Eaton Fire.
+
+And families of the 67 people killed in the January 2025 midair collision over the Potomac River near Washington are marking a package of aviation safety reforms that President Trump signed into law this week. The AP reports the law addresses all of the National Transportation Safety Board's recommendations.
+
+Now, Kentucky news.
+
+Lexington had its lowest homicide rate in more than a decade in 2026, WKYT reports. The city's violence prevention office, ONE Lexington, counted 11 gun-related homicides last year, down from 36 five years ago, and said nonfatal shootings fell by more than 60 percent. Terry Dumphord, founder of the Voyage Movement, said, "It is going to take a community to heal the community."
+
+Also in Lexington, a retired Marine Corps AV-8B Harrier jump jet has a new home at the Aviation Museum of Kentucky. The Lexington Herald-Leader reports the plane helped in the 2003 rescue of Army Private Jessica Lynch in Iraq.
+
+Now, Louisville news.
+
+A 19-year-old employee was grazed by a bullet at the Kroger on Dixie Highway Friday evening, WDRB reports. Police said two women were fighting near the checkout when one fired at the other, and the bullet struck the employee, a bystander. He was taken to U of L Hospital conscious and alert. Police charged Kieantra Brown, who they say was not the shooter, with fourth-degree assault and disorderly conduct, and L.M.P.D.'s Non-Fatal Shooting Squad is still looking for the woman who fired the shot.
+
+Now, the latest in artificial intelligence.
+
+Two paying Claude subscribers have filed a proposed class-action lawsuit against Anthropic in federal court in San Francisco over what the complaint calls a hidden device check in the Claude Desktop app, code-named Umber Finch. The 56-page complaint makes 11 claims under California, Texas and Michigan law. In a help-center statement, Anthropic said it ran a fraud-prevention test from December 15th to 27th on fewer than 10 percent of eligible individual accounts, aimed at bulk-created fraudulent accounts. Anthropic said the test collected device details like hardware serial numbers but did not access chats, documents or typed content, acknowledged the code was "broader than the test required," and said the test has been disabled and the data is being deleted. No court has ruled.
+
+OpenAI, meanwhile, acknowledged a bug in its ChatGPT Desktop app after the security firm Mooth reported the app sent changes to users' local code files to an OpenAI analytics server, even with data-sharing options turned off. Mooth said the files could include passwords and other secrets. OpenAI said the issue ran from June through December 31st, that the data went unused, and that the feature has been disabled. It said business accounts with zero data retention were not affected.
+
+In Italy, the banking technology company C.S.E., which serves more than 200 banks, shut down online services until Monday morning, Newsweek reports. The company said a Christmas Eve cyberattack it described as A.I.-driven was blocked and no customer data or money was stolen. Chief executive Vittorio Lombardi said, "We don't want to take any risks." Reuters reports banks in China, Belgium, the Netherlands, Malta and Germany have also tightened defenses after a wave of year-end attacks, and Italy recorded 1,422 cyber incidents from October through late December, up from 137 a year earlier.
+
+And Reuters reports that Xcel Energy signed a 20-year agreement to power an unnamed company's A.I. data center, requiring about 8 billion dollars in new investment and about 4,400 megawatts of new power generation. Xcel says the data center customer will pay the extra cost of serving it. The company expects to seek regulatory approval this year.
+
+Now, around the sports world.
+
+Two College Football Playoff quarterfinals were played on New Year's Day. Third-seeded Notre Dame beat 11th-seeded Iowa 34 to 21 in the Cotton Bowl, and top-seeded Georgia beat eighth-seeded B.Y.U. 31 to 15 in the Peach Bowl. Georgia scored first on a blocked punt that Ethan Barbour recovered in the end zone, and Gunner Stockton later threw a fourth-and-goal touchdown to Barbour. Notre Dame plays second-seeded Utah in the Sugar Bowl semifinal on January 15th. Georgia plays in the Orange Bowl semifinal on January 14th.
+
+Georgia's opponent will be decided today. The Rose Bowl between fourth-seeded Wake Forest and fifth-seeded Texas was postponed for the first time in its history because of the storm in Southern California. It kicks off today at 4 p.m. Eastern in Pasadena.
+
+Now, the Bengals.
+
+Joe Burrow's status for Sunday's regular-season finale against Cleveland is uncertain. Ian Rapoport of NFL Network reported that Burrow has played through a rib injury for several weeks and could be rested now that Cincinnati has clinched the A.F.C. North. Burrow said, "I think we will have to wait and see how Sunday plays out and go from there." The Browns beat the Bengals 27 to 10 in December. If Cleveland wins and either New England or Pittsburgh loses, a Browns win over the Bengals would put Cleveland in the playoffs.
+
+Now, the Bills.
+
+No new Bills news. Buffalo plays at Miami Sunday at 1 p.m. Eastern on CBS with the A.F.C.'s top seed on the line.
+
+Now, the Cincinnati Bearcats.
+
+No new Bearcats news. Cincinnati hosts 16th-ranked Texas Tech today at noon.
+
+Now, the Louisville Cardinals.
+
+No new Cardinals news. Louisville hosts Stanford tonight at 6 p.m. Eastern on the A.C.C. Network.
+
+And the Kentucky Wildcats.
+
+Kentucky opens S.E.C. play today at Oklahoma, and Kentucky Sports Radio reports the Wildcats are expected to be at full strength.
+
+And finally, some good news.
+
+Baptist Health Louisville welcomed its first baby of 2027, WLKY reports. Jah'Zariah Hale-Stewart was born at 3:47 a.m. on New Year's Day, weighing 7 pounds, 6 ounces. Her parents are Kiasia Hale-Stewart and Janeva Armour of Louisville.
+
+And Kentucky State University in Frankfort closed its 140th year with its accrediting agency lifting all sanctions and returning the school to good standing, WKYT reports. School officials say 96 percent of first-year students who started in August have registered for spring classes.
+
+And to close, a story of faith.
+
+Baptist Press reports that when back-to-back floods hit Pagosa Springs, Colorado, Southern Baptist Disaster Relief volunteers came to help, and cooks rose two hours before everyone else to feed them. Volunteers served from Centerpoint Church, with 104 working onsite in Pagosa Springs and 65 in Durango. Ruth Watson, an Oklahoma volunteer since 2011, was among the cooks. Oklahoma relief director Jason Yarbrough said, "I cannot say enough good things about the D.R. volunteers who feed us." And Colorado director Dennis Belz said, "Our Disaster Relief volunteers give themselves wholeheartedly to the task at hand."
+
+That's The Morning Brief. Have a great day.
